@@ -1,49 +1,41 @@
-import { useState, useMemo, useEffect } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import {
+  Award,
+  BarChart2,
+  BookOpen,
+  Check,
+  Code,
+  Copy,
+  Cpu,
+  Database,
+  DollarSign,
+  Download,
+  List,
+  RefreshCw,
+  Search,
+  ShoppingCart,
+  Sparkles,
+  TrendingUp
+} from "lucide-react";
+import { AnimatePresence, motion } from "motion/react";
+import { useEffect, useMemo, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import {
-  TrendingUp,
-  ShoppingCart,
-  DollarSign,
-  Award,
-  Download,
-  Copy,
-  Code,
-  Check,
-  Database,
-  FileText,
-  Play,
-  Cpu,
-  BarChart2,
-  Star,
-  MapPin,
-  RefreshCw,
-  HelpCircle,
-  CheckCircle2,
-  List,
-  ChevronRight,
-  Sparkles,
-  Search,
-  BookOpen
-} from "lucide-react";
-import {
-  ResponsiveContainer,
-  LineChart,
-  Line,
-  AreaChart,
   Area,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  Legend,
-  BarChart,
+  AreaChart,
   Bar,
+  BarChart,
+  CartesianGrid,
   Cell,
-  PieChart as RechartsPieChart,
+  Legend,
+  Line,
   Pie,
+  PieChart as RechartsPieChart,
+  ResponsiveContainer,
+  Scatter,
   ScatterChart,
-  Scatter
+  Tooltip,
+  XAxis,
+  YAxis
 } from "recharts";
 
 import {
@@ -52,8 +44,7 @@ import {
   generateSalesData,
   getSummaryStats,
   PYTHON_FILES,
-  SalesRecord,
-  CompetitorProduct
+  SalesRecord
 } from "./data/bathroomData";
 
 export default function App() {
@@ -1235,11 +1226,11 @@ export default function App() {
           <div className="flex items-center gap-2">
             <span className="font-display font-medium text-slate-900">亚马逊卫浴AI市场分析系统 v3.1</span>
             <span>|</span>
-            <span>计算机与数据科学学院期末交付作品</span>
+            <span>AI期末交付作品</span>
           </div>
           <div className="flex items-center gap-4">
-            <span>指导老师：大连理工大学商学院考查组</span>
-            <span>学生：大学课程项目攻坚小组</span>
+            <span>指导老师：王敏</span>
+            <span>学生：18小组</span>
           </div>
         </div>
       </footer>
