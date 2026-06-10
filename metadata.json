@@ -1,0 +1,8 @@
+{
+  "name": "Amazon卫浴市场与AI商业分析系统",
+  "description": "基于Amazon卫浴品类爬虫数据与企业内部销售数据的BI可视化、多维市场分析与Gemini AI智能决策支持系统，一键生成课程期末项目成果。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
